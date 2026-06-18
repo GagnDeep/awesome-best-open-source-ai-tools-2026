@@ -103,6 +103,7 @@ All repositories below are public GitHub projects. Total verified entries in thi
 - [PyTorch Lightning](https://github.com/Lightning-AI/pytorch-lightning) - High-level training framework for cleaner PyTorch projects.
 - [BentoML](https://github.com/bentoml/BentoML) - Build and ship AI model APIs and inference services.
 - [MLflow](https://github.com/mlflow/mlflow) - Experiment tracking, model management, and MLOps platform.
+- [Future AGI](https://github.com/future-agi/future-agi) - Open-source platform for agent simulation, evaluating, tracing, guarding, and auto-improving AI agents.
 - [Kubeflow](https://github.com/kubeflow/kubeflow) - Kubernetes-native machine learning platform.
 - [Feast](https://github.com/feast-dev/feast) - Open source feature store for production ML systems.
 - [Triton Inference Server](https://github.com/triton-inference-server/server) - Multi-framework inference server for production deployment.
