@@ -125,6 +125,7 @@ All repositories below are public GitHub projects. Total verified entries in thi
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - Full-stack self-hosted RAG and document chat workspace.
 - [Lobe Chat](https://github.com/LobeHub/lobe-chat) - Open source chat UI for local and hosted AI backends.
 - [n8n](https://github.com/n8n-io/n8n) - Self-hostable automation platform with strong AI workflow support.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 
 ## FAQ
 
