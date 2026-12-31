@@ -111,6 +111,7 @@ All repositories below are public GitHub projects. Total verified entries in thi
 - [Chroma](https://github.com/chroma-core/chroma) - Developer-friendly embedding database for local AI apps and RAG.
 - [Haystack](https://github.com/deepset-ai/haystack) - Framework for search, retrieval, question answering, and RAG pipelines.
 - [dstack](https://github.com/dstackai/dstack) - Open source orchestration layer for AI workloads on cloud and on-prem GPUs.
+- [NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) - Checks the integrity of exported AI runtime evidence archives against a published specification and conformance corpus.
 
 ### Self-Hosted AI Solutions
 
